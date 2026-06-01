@@ -16,7 +16,7 @@ def estado_hidratacion(agua, agua_beber):
         return "El agua recomendada no puede ser cero."
     except TypeError:
         return "Los valores de agua y agua recomendada deben ser numéricos."
-    if agua >= agua_beber:
+    if agua > agua_beber:
         return "Bebiste suficiente por " + str(agua_porcentaje) + "%, sigue así"
     elif agua_porcentaje == 100:
         return "Bebiste exactamente lo recomendado, sigue así"
